@@ -1,5 +1,10 @@
 # overlay
 
+## Essays by Knstntnmmi
+
+**[The New Aristocracy of Networks](https://knstntnmmi.github.io/Projects-Public/essays/the-new-aristocracy-of-networks/)** — an illustrated speculative essay on AGI, resource scarcity, territorial access and the inner life (30 November 2026). [Original Markdown](essays/the-new-aristocracy-of-networks.md). The essay has its own copyright notice and is not licensed under the software license.
+
+
 Shows what the published rules of BaZi, Vedic and Western astrology and the I Ching say about a period, each statement with its rule and its source. Website: <https://knstntnmmi.github.io/Projects-Public/>.
 
 ![The decade grid for the constructed sample moment j2000, topic wealth, 2026 to 2035: one row per technique, one column per year, each cell marked supports, cautions, mixed or nothing said.](overlay/docs/img/forecast-grid.svg)

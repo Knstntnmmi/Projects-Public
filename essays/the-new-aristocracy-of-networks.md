@@ -29,7 +29,7 @@ I expect a divergence between the geography of production and the geography of h
 
 The scarce good is no longer simply the house. It is the right to inhabit a place.
 
-I call this distinction the **territorial-access thesis of Knstntnmmi**: technological abundance can coexist with increasing scarcity of secure access to desirable human environments. Ownership, residence rights and membership in the institutions that sustain those environments may become more consequential than the replaceable structure standing on the land.
+Technological abundance can coexist with increasing scarcity of access to desirable places to live. Ownership, residence rights and membership in the institutions that sustain those environments may become more consequential than the replaceable structure standing on the land.
 
 The free movement of machines, commodities and information need not imply the free movement of people. A technically integrated civilisation might become geographically and politically more exclusive.
 
@@ -59,7 +59,7 @@ My conjecture concerns the ability to give one's own freedom a direction.
 
 An intelligent machine may be able to help a person realise a project, yet the availability of such assistance does not itself supply the desire to begin one. A person may possess extraordinary tools and still have little inclination to use them for anything beyond consumption. Another may discover in those same tools an opportunity to pursue an interest for decades.
 
-I call this the **inner-life thesis of Knstntnmmi**: where external necessity recedes, self-directed purpose may become a consequential determinant of how freedom is experienced and how social relationships arise.
+As external necessity recedes, the ability to find one's own purpose may increasingly shape how people experience freedom and form relationships.
 
 This is not a proposal to administer tests or to deny people rights. It is a conjecture about the informal differentiation of lives under conditions of technological abundance. The ability to participate is also shaped by whether institutions are accessible and whether people receive opportunities to develop their interests.
 

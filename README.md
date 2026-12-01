@@ -4,7 +4,7 @@
 
 **[The New Aristocracy of Networks](https://knstntnmmi.github.io/Projects-Public/essays/the-new-aristocracy-of-networks/)** — an illustrated speculative essay on AGI, resource scarcity, territorial access and the inner life (30 November 2026). [Original Markdown](essays/the-new-aristocracy-of-networks.md). The essay has its own copyright notice and is not licensed under the software license.
 
-**[the Return of the Polymath](https://knstntnmmi.github.io/Projects-Public/essays/the-return-of-the-polymath/)** — a companion essay on technological abundance, intellectual life and the Uranus–Pluto cycle (1 December 2026). [Markdown](essays/the-return-of-the-polymath.md).
+**[the Return of the Polymath](https://knstntnmmi.github.io/Projects-Public/polymath/)** — an illustrated exploratory essay on cultural uniformity, capital satiation and polymathy (1 December 2026). [Markdown](essays/the-return-of-the-polymath.md).
 
 
 Shows what the published rules of BaZi, Vedic and Western astrology and the I Ching say about a period, each statement with its rule and its source. Website: <https://knstntnmmi.github.io/Projects-Public/>.

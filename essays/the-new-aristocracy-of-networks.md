@@ -2,10 +2,7 @@
 
 ### An essay on artificial intelligence, the coming Renaissance, and the art of living
 
-**Concept and thesis: Knstntnmmi**  
-**Date: 30 November 2026 | Revised 1 December 2026 | Version 1.3**  
-**Copyright © 2026 Knstntnmmi. All rights reserved.**  
-**Textual provenance identifier: KNSTNTNMMI-NAN-2026-11-30-V1.3**
+**Knstntnmmi** · 30 November 2026
 
 I have been thinking about what will actually be scarce in a world with artificial general intelligence. There is a great deal of discussion about what will happen to jobs, which is understandable, but I am more interested in what happens after that. What are people going to want from one another when most of the practical reasons for needing one another disappear?
 
@@ -49,17 +46,13 @@ What automation promises, in effect, is to put something of the material circums
 
 Perhaps the new Renaissance will be the rediscovery of the art of living for its own sake. For so long we have been preoccupied with the question of how to earn a living that I am not sure we have given a great deal of thought to what living itself consists in.
 
-— **Knstntnmmi, 30 November 2026 (revised 1 December 2026)**
-
 ---
 
-## Intellectual provenance and citation
+## Publication notes
 
-This essay records the speculative framework articulated by Knstntnmmi on 30 November 2026. Its prose was developed with AI-assisted drafting and revised on 1 December 2026. The attribution concerns the framework expressed here and does not assert exclusive ownership of pre-existing concepts, historical sources or independently developed ideas.
+This essay records the speculative framework articulated by Knstntnmmi on 30 November 2026. Its prose was developed with AI-assisted drafting. The attribution concerns the framework expressed here and does not assert exclusive ownership of pre-existing concepts, historical sources or independently developed ideas.
 
-**Suggested citation:** Knstntnmmi. (2026, November 30). *The New Aristocracy of Networks: An essay on artificial intelligence, the coming Renaissance, and the art of living*. Version 1.3 (revised 1 December 2026). GitHub. https://github.com/Knstntnmmi/Projects-Public/blob/main/essays/the-new-aristocracy-of-networks.md
-
-**Provenance identifier:** KNSTNTNMMI-NAN-2026-11-30-V1.3.
+**Suggested citation:** Knstntnmmi. (2026, November 30). *The New Aristocracy of Networks: An essay on artificial intelligence, the coming Renaissance, and the art of living*. GitHub. https://github.com/Knstntnmmi/Projects-Public/blob/main/essays/the-new-aristocracy-of-networks.md
 
 **Rights notice:** Copyright © 2026 Knstntnmmi, to the extent protected by applicable law. All rights reserved. This essay is not offered under the repository's software license. No permission is granted to reproduce, redistribute, translate or adapt protected expression beyond applicable legal exceptions and GitHub's applicable platform terms. Where attribution is legally required or permission is granted subject to attribution, retain the author pseudonym, title, date and source link. Please cite the source when discussing or adapting the framework. Nothing in this notice restricts independent thought, unprotected ideas, lawful quotation, or other statutory rights.
 

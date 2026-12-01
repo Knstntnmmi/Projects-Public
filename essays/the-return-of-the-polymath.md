@@ -1,58 +1,37 @@
 # the Return of the Polymath
 
-### An essay on technological abundance, the division of knowledge, and the coming Renaissance
+### On the narrowing of the world and the satiation of capital
 
-1 December 2026 · Companion essay to [The New Aristocracy of Networks](the-new-aristocracy-of-networks.md)
+**Knstntnmmi** · 1 December 2026
 
-One of the curious consequences of the industrial revolution was that a man could become more knowledgeable in his particular occupation and less acquainted with the world in which that occupation took place. The division of labour, which proved so extraordinarily productive in the manufacture of goods, gradually became a division of intellectual life. The engineer, the financier, the historian and the philosopher acquired their own languages, and eventually required interpreters to speak to one another.
+> Il se faut reseruer vne arriere-boutique, toute nostre, toute franche, en laquelle nous establissions nostre vraye liberté et principale retraicte et solitude.
+>
+> — [Michel de Montaigne, Essais, livre I, « De la solitude »](https://fr.wikisource.org/wiki/Page:Montaigne_-_Essais,_Didot,_1907,_tome_1.djvu/436)
 
-Artificial intelligence may alter this arrangement. Not because a machine can make everyone learned, but because the practical cost of proceeding from one discipline to another is beginning to fall. It is worth considering what sort of person might emerge from this change, and what material circumstances would make such a life possible.
+What is a polymath? I suppose I have always thought of one as somebody with a great many interests, though perhaps I am confusing an interest with an ability. A person may be interested in music without being a particularly good musician. I wonder whether it will matter very much in the future that he is not a good musician, or whether it will matter a great deal more than it does now.
 
-## The thread of glass
+One of the things that struck me when looking at life during the Renaissance was the sheer number of things people seemed to find to do. I say seemed, since I am looking at a period through the things it thought worth preserving, which is a rather peculiar way of looking at everyday life. But I have the impression of a variety of occupations and amusements which is not quite like our own variety. I do not know that I would have had more things to do then than I have now. Surely I have an almost unlimited choice of things to do now. Yet the world seems in some respects narrower.
 
-On 27 January 1966, Charles Kao presented research on the transmission of light through glass fibres to the Institution of Electrical Engineers in London. The paper he wrote with George Hockham appeared that July. The great difficulty was not an insuperable property of glass but the impurities it contained. A sufficiently pure fibre might carry information over distances useful for telecommunications.
+![Children playing a multitude of different games in a Flemish town.](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg)
 
-The succession of events is instructive. In 1977, optical fibres began carrying commercial telephone traffic. In 1988, TAT-8 connected the two sides of the Atlantic. In the 1990s the commercial internet expanded, and on 22 November 1997 the Fibreoptic Link Around the Globe entered service. By 2008, damage to cables in the Mediterranean was sufficient to disturb communications across parts of the Middle East and South Asia. The ingenious experiment had become an indispensable part of civilisation.
+*Children’s Games.* [Pieter Bruegel the Elder · 1560 · Kunsthistorisches Museum, Vienna](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg). Public domain.
 
-There is an astrological chronology which runs alongside this history. The Uranus–Pluto conjunctions of 1965–1966 in Virgo were followed by the semisextile around 1977, the semisquare around 1988, the sextile in 1995–1997, the quintile in 2006–2008 and the square in 2012–2015. The latter years saw the further expansion of high-capacity networks and residential broadband. On 29 November 2026, the two planets formed the second of five exact trines extending through May 2028, this time in Gemini and Aquarius.
+Take coffee shops, for instance. I can go to another country and find a coffee shop remarkably like one I have been to at home. I can have a preference for one over another, and there are a great many of them from which to choose, but it is not really a different sort of activity that I am choosing. I find it odd that the more extensively one can travel, the more one finds oneself able to lead much the same life in another place. This is convenient, of course; I am not sure it is altogether agreeable.
 
-These correspondences furnish a speculative historical framework, not a demonstration that planetary positions cause technological developments. Nor can a selection of favourable examples establish a statistical correlation. What the history of fibre itself establishes is how a discovery becomes an industry, an industry becomes infrastructure, and infrastructure becomes a question of power.
+It seems to me that industry has given us an abundance of material capital without necessarily giving us a corresponding abundance of cultural capital. Perhaps it has done something more peculiar still. The cultural capital which does exist has become increasingly unified. A person can know how to dress, what to drink, what sort of room to inhabit, and what to admire in another person, without having lived among the people from whom these tastes originally came. The forms of life are communicated much more readily than they are invented.
 
-## The abundance of capital and the scarcity of access
+I am not altogether sure what I mean by a lack of cultural capital. Certainly there is more music available to me than I could listen to in a lifetime, and more books than I could read. It would be absurd to say there is a shortage of either. But there is a distinction, I think, between having a great deal of culture available for consumption and having a culture of one's own. I may spend all my time listening to music and yet never have thought about what kind of music I would like to have at a gathering of my friends.
 
-It is tempting to speak of artificial intelligence as though it were something immaterial. Yet a conversation with a machine requires electricity, manufactured semiconductors, cooling equipment, cables and an elaborate succession of institutions. According to the International Energy Agency, the capital expenditure of five large technology companies exceeded four hundred billion dollars in 2025, while electricity consumption by data centres rose by seventeen per cent in that year.
+I wonder whether something of this sort accounts for the attraction of the Renaissance to me. Not that the Renaissance was a consequence of industrial abundance; the order of events was plainly otherwise. But in its little circles, in the rooms in which people read to one another and took an interest in a great many things, I find a picture of a life which is perhaps becoming desirable again. One may have a whole world available to oneself and nevertheless wish to retire into a rather small part of it.
 
-One may imagine a point of capital satiation: not the disappearance of investment or the universal satisfaction of wants, but a condition in which productive equipment and intellectual assistance are sufficiently abundant that acquiring still more of them ceases to be the principal ambition of some people. Such a condition need not imply that capital is evenly distributed. Indeed, the abundance of manufactured things could coincide with the concentration of ownership over the facilities that produce them.
+![A small gathering of people in a room filled with paintings.](https://upload.wikimedia.org/wikipedia/commons/a/a7/David_Teniers_%28II%29_-_Archduke_Leopold_Wilhelm_in_his_Gallery_-_WGA22061.jpg)
 
-The question of who owns an optical network is therefore of the same family as the question of who owns a power station, a semiconductor foundry or a source of fresh water. Financial arrangements, trade relations and the jurisdiction in which an asset stands may determine who enjoys the fruits of technical progress. The liberty to pursue an intellectual life cannot be inferred from the existence of the machinery alone.
+*Archduke Leopold Wilhelm in his Gallery.* [David Teniers the Younger · 1647–1651 · Museo del Prado](https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_Archduke_Leopold_Wilhelm_in_his_Gallery_-_WGA22061.jpg). Public domain.
 
-## The return of the polymath
+Montaigne speaks of a room of the mind which is to remain entirely one's own. I wonder if it is possible for several people to have such a room together. They would have their particular enthusiasms, their own peculiar associations of ideas, and things they found amusing which would not necessarily amuse anyone else. There would be no particular need for them to persuade the rest of the world of the merits of these things. Much of what makes the company of certain people agreeable is precisely what is lost when one tries to explain it to others.
 
-The Renaissance polymath was not necessarily a man who possessed an encyclopaedic knowledge of everything. What distinguished him was the freedom with which he passed from the observation of nature to the practice of art, from mathematics to architecture, and from the study of antiquity to the problems of his own time. These pursuits could illuminate one another.
+I have been thinking about what happens when we reach some degree of satiation with capital. By this I do not mean that everyone has acquired everything he wants, or that there is no longer any need of money. I mean rather the point at which the multiplication of one's material possessions ceases to make an appreciable difference to the sort of life one leads. What does one begin to want then? Another coffee shop? Perhaps a rather different sort of afternoon.
 
-The modern specialist will remain indispensable. A bridge ought to be built by someone who understands bridges, and a surgeon must know considerably more than the patient who has read about surgery. But there is no compelling reason why a person trained in one discipline should have to remain intellectually confined to it for the remainder of his life.
+If the practical application of intelligence is increasingly entrusted to machines, I wonder what will become of all the interests which once found their expression in doing things. Will they become a world inside the person? And yet I am not sure why this ought to be so. I can imagine someone taking up an instrument for the very reason that there is no longer any need for him to be proficient in it. There is something disagreeable about having to justify an interest by the excellence of its results. Perhaps the distinction between an interior and an exterior life is not so important as whether the life in question is one's own.
 
-The possibility offered by artificial intelligence is that the impediments to exploration may diminish. A historian can examine a mathematical argument; a musician can experiment with the physics of acoustics; an engineer can study a legal institution without waiting years to acquire the preliminary vocabulary. None of these things amounts to mastery. The merit of the instrument is that it may permit the beginning of inquiries that would otherwise never have been undertaken.
-
-The rarer faculty may consequently be judgement: knowing which questions deserve attention, discerning an analogy from a superficial resemblance, and recognising when a beautifully articulated explanation is false. The polymath of the coming age will need the humility to defer to expertise and the independence to notice what specialists, occupied with their own problems, have not thought to connect.
-
-## An education for freedom
-
-There is a difference between knowing many things and having a cultivated mind. A machine may supply the former on demand; it cannot spare a person the experience of living, the discipline of attention, or the effort of developing taste. A lifetime spent issuing instructions to an obedient machine might produce a remarkable collection of objects and a rather impoverished human being.
-
-The return of the polymath would thus be as much an educational and social development as a technological one. It would require time not entirely mortgaged to earning a living, access to the instruments of inquiry, and other people with whom it is possible to disagree fruitfully. If the benefits of automation are narrowly appropriated, the freedom to cultivate several arts and sciences may become the privilege of a new aristocracy rather than the ordinary condition of citizenship.
-
-Where the preceding essay, The New Aristocracy of Networks, asks what will remain scarce when productive intelligence becomes plentiful, this essay asks what human capacities might flourish under those circumstances. The answers are related. A society may possess all the technical apparatus of a Renaissance and still fail to have one.
-
-The highest use of abundant intelligence may be neither to produce more intelligence nor to multiply production without end, but to restore to human beings the leisure to become interesting to themselves and to one another. The return of the polymath, if it comes, will be measured less by the number of things a person can cause to be done than by the number of things he has learned to understand and love.
-
-## References
-
-- [Kao and Hockham's 1966 paper and January presentation — Nature Photonics](https://www.nature.com/articles/nphoton.2016.135)
-- [The Chicago Lightwave Communications Project — Bell Labs](https://www.nokia.com/bell-labs/publications-and-media/publications/atlanta-fiber-system-experiment-the-chicago-lightwave-communications-project/)
-- [Your Engineering Heritage: Fiber Optics — IEEE-USA](https://insight.ieeeusa.org/articles/your-engineering-heritage-fiber-optics/)
-- [FLAG Telecom annual filing, 2000 — SEC](https://www.sec.gov/Archives/edgar/data/1102752/000091205701505866/a2042795z10-k.txt)
-- [Mediterranean Fibre Cable Cut — RIPE NCC](https://www.ripe.net/analyse/archived-projects/mediterranean-fibre-cable-cut/)
-- [Fiber Optic History Timeline — Fiber Optic Association](https://www.thefoa.org/Timeline/)
-- [Uranus–Pluto trine series, 2026–2028 — Cafe Astrology](https://cafeastrology.com/events/uranus-trine-pluto-2nd/)
-- [Key Questions on Energy and AI — IEA, 2026](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary)
+The polymath I am thinking of may not be a man who is distinguished by knowing a great deal about a great many things. He may be somebody whose curiosity has not been obliged to follow the divisions which society has made for him. He might have his own little world, and spend much of his life in the little worlds of his friends. I have not quite decided whether this is a retreat from the world or a way of making the world larger again.

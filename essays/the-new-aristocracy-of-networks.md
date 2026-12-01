@@ -31,7 +31,7 @@ Goods, machines and information can circulate freely while the movement of human
 
 ## III. Association beyond utility
 
-The most fruitful acquaintances of my life, I suspect, are those for which I had no strategic use in advance. A person interested in philosophy, painting, botany or architecture seeks the company of others because the subject itself is inexhaustible. One has something to show, something to learn, something to dispute. Friendship emerges from the pursuit.
+The most fruitful acquaintances often begin without any strategic intention. A person interested in philosophy, painting, botany or architecture seeks the company of others because the subject itself is inexhaustible. One has something to show, something to learn, something to dispute. Friendship emerges from the pursuit.
 
 This is a different species of association from the professional ritual of networking, in which every acquaintance is assessed for its prospective usefulness. The irony is that relationships formed without such calculation often prove the most fertile of all. They endure because there is something besides the relationship itself to sustain them.
 

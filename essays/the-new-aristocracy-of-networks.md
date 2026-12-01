@@ -50,7 +50,7 @@ Perhaps the new Renaissance will be the rediscovery of the art of living for its
 
 ## Publication notes
 
-This essay records the speculative framework articulated by Knstntnmmi on 30 November 2026. Its prose was developed with AI-assisted drafting. The attribution concerns the framework expressed here and does not assert exclusive ownership of pre-existing concepts, historical sources or independently developed ideas.
+This essay records the speculative framework articulated by Knstntnmmi on 30 November 2026. Its prose was developed with AI-assisted drafting. The Flemish-inspired illustrations in the web edition were AI-generated in 2026. The attribution concerns the framework expressed here and does not assert exclusive ownership of pre-existing concepts, historical sources or independently developed ideas.
 
 **Suggested citation:** Knstntnmmi. (2026, November 30). *The New Aristocracy of Networks: An essay on artificial intelligence, the coming Renaissance, and the art of living*. GitHub. https://github.com/Knstntnmmi/Projects-Public/blob/main/essays/the-new-aristocracy-of-networks.md
 

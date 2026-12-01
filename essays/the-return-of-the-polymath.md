@@ -24,7 +24,7 @@ There was to be something about machines here. That our interests, the practical
 >
 > — [Leon Battista Alberti, I libri della famiglia, II](https://it.wikisource.org/wiki/Pagina:Alberti,_Leon_Battista_%E2%80%93_Opere_volgari,_Vol._I,_1960_%E2%80%93_BEIC_1723036.djvu/137)
 
-— and yet I had got so far as to relieve the poor fellow of everything he delighted in doing. Even the opening of a bottle! No. And the violin, as I was saying. If it is my friend playing it, and he plays badly, what business is it of mine to have the thing played better by something else? There are evenings, of course, when one would be grateful.
+— and yet I had got so far as to relieve the poor fellow of everything he delighted in doing. No. And the violin, as I was saying. If it is my friend playing it, and he plays badly, what business is it of mine to have the thing played better by something else? There are evenings, of course, when one would be grateful.
 
 Cultural capital. I do not much like the word capital here, though there is something in it. The currency of it, principally. What passes for taste in Taipei passes for taste elsewhere. Rather too good a currency, I fancy. I shall know how to be a man of taste among people I have never met, and when I meet them? What have they brought me that I haven't already seen? We are wonderfully rich in things. In the kinds of lives, though —
 
